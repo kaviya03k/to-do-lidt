@@ -1,0 +1,85 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(to bottom right,rgb(26, 142, 243),aquamarine);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid green;
+    /* background-color: rgb(186, 201, 196); */
+
+}
+.container{
+    height: 70px;
+    width: 400px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px ;
+}
+input{
+    height: 40px;
+    width: 20rem;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+}
+.btn{
+    border: none;
+
+    border-radius: 50%;
+    font-size:30px ;
+    margin: 5px;
+    padding: 7px;
+}
+.container1{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    margin: 5px;
+    padding: 10px;
+    color: green;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: black;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+.btn2{
+    background-color: rgb(255, 0, 0);
+    padding: 5px;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+li{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
